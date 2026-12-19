@@ -1,0 +1,64 @@
+# All Linux Commands I've Encountered so far
+- `alias`
+- `aspell`
+- `awk`
+- `cat`
+- `comm`
+- `chmod`
+- `cut`
+- `date`
+- `diff`
+- `exec`
+- `exit`
+- `expand`
+- `fmt`
+- `fold`
+- `find`
+- `file`
+- `grep`
+- `hash`
+- `head`
+- `id`
+- 'join'
+- `less`
+- `locate` -- `plocate` vs `mlocate`
+- `nl`
+- `nslookup`
+- `patch`
+- `paste`
+- `pr`
+- `printf`
+- `perl`
+- `rev` -- reverse
+- `sed`
+- `sort`
+- `stat`
+- `tac` -- reverse of cat program-- T A C
+- `tail`
+- `tee`
+- `tr`
+- `traceroute`
+- `tty`
+- `unalias`
+- `uniq`
+- `unexpand`
+- `wc`
+- `test`
+- `gzip`
+- `gunzip`
+- `zcat`
+- `zless`
+- `bzip2`
+- `bunzip2`
+- `bzcat`
+- `bzip2recover`
+- `tar` -- tape archive
+- `zip`
+- `unzip`
+- `rsync`
+- `locale`
+- `xxd` 
+
+
+- `tty`
+- `exec`
