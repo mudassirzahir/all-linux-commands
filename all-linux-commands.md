@@ -58,7 +58,7 @@
 - `rsync`
 - `locale`
 - `xxd` 
-
+- `hexedit`
 
 - `tty`
 - `exec`
